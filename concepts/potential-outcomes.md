@@ -1,0 +1,35 @@
+---
+id: potential-outcomes
+label: Potential outcomes
+aliases:
+- Rubin causal model
+- RCM
+- Neyman-Rubin model
+- counterfactual outcomes
+parents: []
+related:
+- sutva
+- ate
+topics:
+- foundations/potential-outcomes
+---
+
+# Potential outcomes
+
+Framework that defines causal effects as contrasts between the outcomes a unit would have under different treatment values, only one of which is ever observed.
+
+<!-- BEGIN GENERATED: resources (build.py) -->
+
+**Narrower:** [Average treatment effect](ate.md), [Ignorability / unconfoundedness](ignorability.md), [Positivity / overlap](positivity.md), [SUTVA](sutva.md)  
+**Related:** [Average treatment effect](ate.md), [SUTVA](sutva.md)  
+
+## Resources (0)
+
+*No resources yet.*
+
+### Via narrower concepts
+
+- [Double/debiased machine learning for treatment and structural parameters](../resources/papers/chernozhukov2018double.md) — Chernozhukov et al. (2018) · *paper, advanced, foundational*
+- [Estimation and Inference of Heterogeneous Treatment Effects using Random Forests](../resources/papers/wager2018estimation.md) — Wager & Athey (2018) · *paper, advanced, foundational*
+
+<!-- END GENERATED -->

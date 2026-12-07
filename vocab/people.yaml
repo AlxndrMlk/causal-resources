@@ -1,0 +1,10 @@
+# Canonical author names and their spelling variants.
+# Entries write authors as "Last, First" strings. When a variant appears,
+# build.py maps it to the canonical name so the author index stays clean.
+# Add a person here when you see two spellings of the same name. Optional: orcid.
+- name: "Pearl, Judea"
+  aliases: ["Pearl, J."]
+- name: "Hernán, Miguel A."
+  aliases: ["Hernan, Miguel A.", "Hernán, Miguel", "Hernan, Miguel"]
+- name: "Chernozhukov, Victor"
+  aliases: ["Chernozhukov, V."]

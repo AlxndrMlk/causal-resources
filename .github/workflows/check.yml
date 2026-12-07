@@ -1,0 +1,17 @@
+name: check
+on:
+  push:
+  pull_request:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync
+      - name: Validate entries and vocabulary
+        run: uv run python scripts/validate.py
+      - name: Generated files are up to date
+        run: uv run python scripts/build.py --check
+      - name: Tests
+        run: uv run pytest -q

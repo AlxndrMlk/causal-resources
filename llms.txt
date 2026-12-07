@@ -1,0 +1,12 @@
+# causal-resources
+
+> Curated library of references on causal inference and causal ML (papers, books, software, courses, talks), with agent-written summaries, controlled concept/topic tags and the owner's own takes. Metadata and summaries only; no full texts.
+
+## Machine-readable
+- [Resources catalog (JSONL)](https://raw.githubusercontent.com/AlxndrMlk/causal-resources/main/catalog/resources.jsonl): one object per resource; metadata, topics, concepts, level, role, summary, key_points, my_take
+- [Concepts catalog (JSONL)](https://raw.githubusercontent.com/AlxndrMlk/causal-resources/main/catalog/concepts.jsonl): aliases, parents, children, related, entry ids
+- [BibTeX](https://raw.githubusercontent.com/AlxndrMlk/causal-resources/main/references.bib)
+
+## Docs
+- [AGENTS.md](https://raw.githubusercontent.com/AlxndrMlk/causal-resources/main/AGENTS.md): how to query and add entries, rules
+- [Index by concept](https://github.com/AlxndrMlk/causal-resources/blob/main/indexes/by-concept.md)

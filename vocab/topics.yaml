@@ -1,0 +1,96 @@
+# Controlled topic tree. Topic IDs are slash paths, e.g. "estimation/ml-based".
+# Entries may only use IDs listed here (validate.py enforces this).
+# Add new subtopics deliberately; prefer tagging a concept over inventing a topic.
+foundations:
+  label: Foundations & frameworks
+  children:
+    potential-outcomes: Potential outcomes / Rubin causal model
+    graphical-models: Causal graphs, SCMs and do-calculus
+    philosophy: Philosophy and history of causality
+    ladder-of-causation: Association, intervention, counterfactuals
+identification:
+  label: Identification
+  children:
+    adjustment: Covariate adjustment and confounding
+    instrumental-variables: Instrumental variables
+    front-door: Front-door and other non-backdoor strategies
+    mediation: Mediation and path-specific effects
+    transportability: Transportability, external validity, data fusion
+    partial-identification: Bounds and partial identification
+    selection-bias: Selection bias and missing data
+estimation:
+  label: Estimation
+  children:
+    weighting: Propensity scores and weighting
+    matching: Matching
+    doubly-robust: Doubly robust and semiparametric estimation
+    ml-based: Machine-learning-based estimation
+    bayesian: Bayesian causal inference
+    heterogeneous-effects: Heterogeneous / conditional effects (CATE)
+    policy-learning: Policy learning and optimal treatment rules
+quasi-experimental:
+  label: Quasi-experimental designs
+  children:
+    difference-in-differences: Difference-in-differences and event studies
+    synthetic-control: Synthetic control
+    regression-discontinuity: Regression discontinuity
+    interrupted-time-series: Interrupted time series
+experiments:
+  label: Experiments
+  children:
+    rcts: Randomized controlled trials
+    ab-testing: Online experiments and A/B testing
+    interference: Interference and spillovers
+    adaptive-experiments: Bandits and adaptive designs
+causal-discovery:
+  label: Causal discovery
+  children:
+    constraint-based: Constraint-based discovery
+    score-based: Score-based discovery
+    functional-models: Functional causal models (LiNGAM, ANM, ...)
+    continuous-optimization: Continuous-optimization discovery (NOTEARS, ...)
+    time-series-discovery: Discovery in time series
+    latent-confounders: Discovery with latent variables
+sensitivity:
+  label: Sensitivity analysis and robustness
+  children:
+    unobserved-confounding: Sensitivity to unobserved confounding
+    refutation: Refutation and falsification tests
+time-series:
+  label: Causality in time series
+  children:
+    granger: Granger causality
+    dynamic-treatments: Time-varying and dynamic treatments
+causal-ml:
+  label: Causality and machine learning / AI
+  children:
+    representation-learning: Causal representation learning
+    llms: Causality and large language models
+    fairness: Causal fairness
+    reinforcement-learning: Causal reinforcement learning
+    robustness: Invariance, distribution shift, generalization
+    explainability: Causal explainability and attribution
+counterfactuals:
+  label: Counterfactual reasoning
+  children:
+    unit-level: Unit-level counterfactuals and probabilities of causation
+    root-cause: Root cause analysis and attribution
+applications:
+  label: Applications
+  children:
+    marketing: Marketing, uplift and MMM
+    economics: Economics and policy evaluation
+    health: Medicine, epidemiology and health
+    tech-industry: Tech industry and product analytics
+    social-science: Social sciences
+software:
+  label: Software and tooling
+  children:
+    python: Python libraries
+    r: R packages
+    other: Other ecosystems
+teaching:
+  label: Teaching and learning resources
+  children:
+    introductory: Introductory material
+    courses: Courses and lecture series
