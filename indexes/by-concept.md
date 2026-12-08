@@ -32,9 +32,10 @@ Each concept page in `concepts/` has the definition, aliases and the same resour
 
 *No resources yet.*
 
-## [Conditional average treatment effect](../concepts/cate.md) (1)
+## [Conditional average treatment effect](../concepts/cate.md) (2)
 
 - [Estimation and Inference of Heterogeneous Treatment Effects using Random Forests](../resources/papers/wager2018estimation.md) — Wager & Athey (2018) · *paper, advanced, foundational*
+- [Target-Weighted Neyman Allocation: Experimental Design for Heterogeneous Treatment Effects under Population Shift](../resources/papers/dang2026target.md) — Dang et al. (2026) · *paper, advanced, method*
 
 ## [Confounding](../concepts/confounding.md) (0)
 
@@ -69,6 +70,10 @@ Each concept page in `concepts/` has the definition, aliases and the same resour
 ## [Doubly robust estimation](../concepts/doubly-robust-estimation.md) (0)
 
 *No resources yet.*
+
+## [Experimental design and treatment allocation](../concepts/experimental-design.md) (1)
+
+- [Target-Weighted Neyman Allocation: Experimental Design for Heterogeneous Treatment Effects under Population Shift](../resources/papers/dang2026target.md) — Dang et al. (2026) · *paper, advanced, method*
 
 ## [Faithfulness](../concepts/faithfulness.md) (0)
 
@@ -171,7 +176,7 @@ Each concept page in `concepts/` has the definition, aliases and the same resour
 
 - [Causal Inference with Differences-in-Differences](../resources/books/dechaisemartin2027causal.md) — de Chaisemartin & D'Haultfoeuille (2027) · *book, intermediate, textbook*
 
-## [Transportability / data fusion](../concepts/transportability.md) (0)
+## [Transportability / data fusion](../concepts/transportability.md) (1)
 
-*No resources yet.*
+- [Target-Weighted Neyman Allocation: Experimental Design for Heterogeneous Treatment Effects under Population Shift](../resources/papers/dang2026target.md) — Dang et al. (2026) · *paper, advanced, method*
 

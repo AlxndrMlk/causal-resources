@@ -2,7 +2,7 @@
 
 # Indexes
 
-5 resources, 42 concepts.
+6 resources, 43 concepts.
 
 - [By concept](by-concept.md)
 - [By topic](by-topic.md)

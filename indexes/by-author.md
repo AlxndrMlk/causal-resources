@@ -18,6 +18,10 @@
 
 - [Causal Inference with Differences-in-Differences](../resources/books/dechaisemartin2027causal.md) — de Chaisemartin & D'Haultfoeuille (2027) · *book, intermediate, textbook*
 
+## Dang, Hoang
+
+- [Target-Weighted Neyman Allocation: Experimental Design for Heterogeneous Treatment Effects under Population Shift](../resources/papers/dang2026target.md) — Dang et al. (2026) · *paper, advanced, method*
+
 ## de Chaisemartin, Clément
 
 - [Causal Inference with Differences-in-Differences](../resources/books/dechaisemartin2027causal.md) — de Chaisemartin & D'Haultfoeuille (2027) · *book, intermediate, textbook*
@@ -49,6 +53,14 @@
 ## Newey, Whitney
 
 - [Double/debiased machine learning for treatment and structural parameters](../resources/papers/chernozhukov2018double.md) — Chernozhukov et al. (2018) · *paper, advanced, foundational*
+
+## Nguyen, Minh
+
+- [Target-Weighted Neyman Allocation: Experimental Design for Heterogeneous Treatment Effects under Population Shift](../resources/papers/dang2026target.md) — Dang et al. (2026) · *paper, advanced, method*
+
+## Pham, Luan
+
+- [Target-Weighted Neyman Allocation: Experimental Design for Heterogeneous Treatment Effects under Population Shift](../resources/papers/dang2026target.md) — Dang et al. (2026) · *paper, advanced, method*
 
 ## Robins, James
 

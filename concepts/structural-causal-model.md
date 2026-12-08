@@ -27,4 +27,8 @@ A set of structural assignments, each variable a function of its parents and an 
 
 *No resources yet.*
 
+### Via narrower concepts
+
+- [Target-Weighted Neyman Allocation: Experimental Design for Heterogeneous Treatment Effects under Population Shift](../resources/papers/dang2026target.md) — Dang et al. (2026) · *paper, advanced, method*
+
 <!-- END GENERATED -->

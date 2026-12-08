@@ -30,4 +30,8 @@ do(X=x) denotes setting X by intervention; the three rules of do-calculus are co
 
 *No resources yet.*
 
+### Via narrower concepts
+
+- [Target-Weighted Neyman Allocation: Experimental Design for Heterogeneous Treatment Effects under Population Shift](../resources/papers/dang2026target.md) — Dang et al. (2026) · *paper, advanced, method*
+
 <!-- END GENERATED -->

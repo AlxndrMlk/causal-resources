@@ -8,6 +8,7 @@
 
 ## 2026
 
+- [Target-Weighted Neyman Allocation: Experimental Design for Heterogeneous Treatment Effects under Population Shift](../resources/papers/dang2026target.md) — Dang et al. (2026) · *paper, advanced, method*
 - [CrispyDrug: A Causal Framework for Learning Shared Representations of Genetic and Chemical Perturbations](../resources/papers/saab2026crispydrug.md) — Saab et al. (2026) · *paper, advanced, method*
 
 ## 2020

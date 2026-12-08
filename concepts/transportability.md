@@ -21,8 +21,8 @@ Conditions under which causal conclusions from one population or study can be tr
 
 **Broader:** [do-operator and do-calculus](do-operator.md)  
 
-## Resources (0)
+## Resources (1)
 
-*No resources yet.*
+- [Target-Weighted Neyman Allocation: Experimental Design for Heterogeneous Treatment Effects under Population Shift](../resources/papers/dang2026target.md) — Dang et al. (2026) · *paper, advanced, method*
 
 <!-- END GENERATED -->

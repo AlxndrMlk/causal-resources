@@ -24,7 +24,9 @@ Topic tree: `vocab/topics.yaml`.
 
 ### Mediation and path-specific effects `identification/mediation` (0)
 
-### Transportability, external validity, data fusion `identification/transportability` (0)
+### Transportability, external validity, data fusion `identification/transportability` (1)
+
+- [Target-Weighted Neyman Allocation: Experimental Design for Heterogeneous Treatment Effects under Population Shift](../resources/papers/dang2026target.md) — Dang et al. (2026) · *paper, advanced, method*
 
 ### Bounds and partial identification `identification/partial-identification` (0)
 
@@ -48,9 +50,10 @@ Topic tree: `vocab/topics.yaml`.
 
 ### Bayesian causal inference `estimation/bayesian` (0)
 
-### Heterogeneous / conditional effects (CATE) `estimation/heterogeneous-effects` (1)
+### Heterogeneous / conditional effects (CATE) `estimation/heterogeneous-effects` (2)
 
 - [Estimation and Inference of Heterogeneous Treatment Effects using Random Forests](../resources/papers/wager2018estimation.md) — Wager & Athey (2018) · *paper, advanced, foundational*
+- [Target-Weighted Neyman Allocation: Experimental Design for Heterogeneous Treatment Effects under Population Shift](../resources/papers/dang2026target.md) — Dang et al. (2026) · *paper, advanced, method*
 
 ### Policy learning and optimal treatment rules `estimation/policy-learning` (0)
 
@@ -70,7 +73,9 @@ Topic tree: `vocab/topics.yaml`.
 
 ## Experiments `experiments` (0)
 
-### Randomized controlled trials `experiments/rcts` (0)
+### Randomized controlled trials `experiments/rcts` (1)
+
+- [Target-Weighted Neyman Allocation: Experimental Design for Heterogeneous Treatment Effects under Population Shift](../resources/papers/dang2026target.md) — Dang et al. (2026) · *paper, advanced, method*
 
 ### Online experiments and A/B testing `experiments/ab-testing` (0)
 

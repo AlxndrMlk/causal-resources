@@ -32,5 +32,6 @@ The population mean of individual treatment effects, E[Y(1) - Y(0)]; ATT/ATC res
 ### Via narrower concepts
 
 - [Estimation and Inference of Heterogeneous Treatment Effects using Random Forests](../resources/papers/wager2018estimation.md) — Wager & Athey (2018) · *paper, advanced, foundational*
+- [Target-Weighted Neyman Allocation: Experimental Design for Heterogeneous Treatment Effects under Population Shift](../resources/papers/dang2026target.md) — Dang et al. (2026) · *paper, advanced, method*
 
 <!-- END GENERATED -->

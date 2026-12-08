@@ -28,8 +28,9 @@ The average treatment effect conditional on covariates, E[Y(1) - Y(0) | X = x], 
 **Narrower:** [Causal forests](causal-forest.md), [Meta-learners](meta-learners.md)  
 **Related:** [Causal forests](causal-forest.md), [Double / debiased machine learning](double-machine-learning.md), [Meta-learners](meta-learners.md)  
 
-## Resources (1)
+## Resources (2)
 
 - [Estimation and Inference of Heterogeneous Treatment Effects using Random Forests](../resources/papers/wager2018estimation.md) — Wager & Athey (2018) · *paper, advanced, foundational*
+- [Target-Weighted Neyman Allocation: Experimental Design for Heterogeneous Treatment Effects under Population Shift](../resources/papers/dang2026target.md) — Dang et al. (2026) · *paper, advanced, method*
 
 <!-- END GENERATED -->
