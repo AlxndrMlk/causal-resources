@@ -56,9 +56,13 @@ Topic tree: `vocab/topics.yaml`.
 
 ## Quasi-experimental designs `quasi-experimental` (0)
 
-### Difference-in-differences and event studies `quasi-experimental/difference-in-differences` (0)
+### Difference-in-differences and event studies `quasi-experimental/difference-in-differences` (1)
 
-### Synthetic control `quasi-experimental/synthetic-control` (0)
+- [Causal Inference with Differences-in-Differences](../resources/books/dechaisemartin2027causal.md) — de Chaisemartin & D'Haultfoeuille (2027) · *book, intermediate, textbook*
+
+### Synthetic control `quasi-experimental/synthetic-control` (1)
+
+- [Causal Inference with Differences-in-Differences](../resources/books/dechaisemartin2027causal.md) — de Chaisemartin & D'Haultfoeuille (2027) · *book, intermediate, textbook*
 
 ### Regression discontinuity `quasi-experimental/regression-discontinuity` (0)
 
@@ -102,7 +106,9 @@ Topic tree: `vocab/topics.yaml`.
 
 ## Causality and machine learning / AI `causal-ml` (0)
 
-### Causal representation learning `causal-ml/representation-learning` (0)
+### Causal representation learning `causal-ml/representation-learning` (1)
+
+- [CrispyDrug: A Causal Framework for Learning Shared Representations of Genetic and Chemical Perturbations](../resources/papers/saab2026crispydrug.md) — Saab et al. (2026) · *paper, advanced, method*
 
 ### Causality and large language models `causal-ml/llms` (0)
 
@@ -126,7 +132,9 @@ Topic tree: `vocab/topics.yaml`.
 
 ### Economics and policy evaluation `applications/economics` (0)
 
-### Medicine, epidemiology and health `applications/health` (0)
+### Medicine, epidemiology and health `applications/health` (1)
+
+- [CrispyDrug: A Causal Framework for Learning Shared Representations of Genetic and Chemical Perturbations](../resources/papers/saab2026crispydrug.md) — Saab et al. (2026) · *paper, advanced, method*
 
 ### Tech industry and product analytics `applications/tech-industry` (0)
 

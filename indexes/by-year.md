@@ -2,6 +2,14 @@
 
 # Resources by year
 
+## 2027
+
+- [Causal Inference with Differences-in-Differences](../resources/books/dechaisemartin2027causal.md) — de Chaisemartin & D'Haultfoeuille (2027) · *book, intermediate, textbook*
+
+## 2026
+
+- [CrispyDrug: A Causal Framework for Learning Shared Representations of Genetic and Chemical Perturbations](../resources/papers/saab2026crispydrug.md) — Saab et al. (2026) · *paper, advanced, method*
+
 ## 2020
 
 - [DoubleML (Python package)](../resources/software/doubleml-for-py.md) — DoubleML (2020) · *software, intermediate, software*

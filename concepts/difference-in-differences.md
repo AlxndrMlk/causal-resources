@@ -26,8 +26,8 @@ Comparing before/after changes between treated and control groups to remove time
 **Narrower:** [Parallel trends](parallel-trends.md)  
 **Related:** [Parallel trends](parallel-trends.md), [Synthetic control](synthetic-control.md)  
 
-## Resources (0)
+## Resources (1)
 
-*No resources yet.*
+- [Causal Inference with Differences-in-Differences](../resources/books/dechaisemartin2027causal.md) — de Chaisemartin & D'Haultfoeuille (2027) · *book, intermediate, textbook*
 
 <!-- END GENERATED -->

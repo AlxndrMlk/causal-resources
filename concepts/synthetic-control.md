@@ -21,8 +21,8 @@ Constructing a weighted combination of untreated units that tracks the treated u
 
 **Related:** [Difference-in-differences](difference-in-differences.md)  
 
-## Resources (0)
+## Resources (1)
 
-*No resources yet.*
+- [Causal Inference with Differences-in-Differences](../resources/books/dechaisemartin2027causal.md) — de Chaisemartin & D'Haultfoeuille (2027) · *book, intermediate, textbook*
 
 <!-- END GENERATED -->

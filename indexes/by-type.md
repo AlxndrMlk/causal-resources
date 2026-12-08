@@ -2,8 +2,13 @@
 
 # Resources by type
 
-## paper (2)
+## book (1)
 
+- [Causal Inference with Differences-in-Differences](../resources/books/dechaisemartin2027causal.md) — de Chaisemartin & D'Haultfoeuille (2027) · *book, intermediate, textbook*
+
+## paper (3)
+
+- [CrispyDrug: A Causal Framework for Learning Shared Representations of Genetic and Chemical Perturbations](../resources/papers/saab2026crispydrug.md) — Saab et al. (2026) · *paper, advanced, method*
 - [Double/debiased machine learning for treatment and structural parameters](../resources/papers/chernozhukov2018double.md) — Chernozhukov et al. (2018) · *paper, advanced, foundational*
 - [Estimation and Inference of Heterogeneous Treatment Effects using Random Forests](../resources/papers/wager2018estimation.md) — Wager & Athey (2018) · *paper, advanced, foundational*
 

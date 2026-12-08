@@ -19,8 +19,8 @@ Assumption that absent treatment, treated and control groups' average outcomes w
 
 **Broader:** [Difference-in-differences](difference-in-differences.md)  
 
-## Resources (0)
+## Resources (1)
 
-*No resources yet.*
+- [Causal Inference with Differences-in-Differences](../resources/books/dechaisemartin2027causal.md) — de Chaisemartin & D'Haultfoeuille (2027) · *book, intermediate, textbook*
 
 <!-- END GENERATED -->

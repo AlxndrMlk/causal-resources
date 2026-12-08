@@ -14,6 +14,14 @@
 
 - [Double/debiased machine learning for treatment and structural parameters](../resources/papers/chernozhukov2018double.md) — Chernozhukov et al. (2018) · *paper, advanced, foundational*
 
+## D'Haultfoeuille, Xavier
+
+- [Causal Inference with Differences-in-Differences](../resources/books/dechaisemartin2027causal.md) — de Chaisemartin & D'Haultfoeuille (2027) · *book, intermediate, textbook*
+
+## de Chaisemartin, Clément
+
+- [Causal Inference with Differences-in-Differences](../resources/books/dechaisemartin2027causal.md) — de Chaisemartin & D'Haultfoeuille (2027) · *book, intermediate, textbook*
+
 ## Demirer, Mert
 
 - [Double/debiased machine learning for treatment and structural parameters](../resources/papers/chernozhukov2018double.md) — Chernozhukov et al. (2018) · *paper, advanced, foundational*
@@ -26,9 +34,17 @@
 
 - [Double/debiased machine learning for treatment and structural parameters](../resources/papers/chernozhukov2018double.md) — Chernozhukov et al. (2018) · *paper, advanced, foundational*
 
+## Feuerriegel, Stefan
+
+- [CrispyDrug: A Causal Framework for Learning Shared Representations of Genetic and Chemical Perturbations](../resources/papers/saab2026crispydrug.md) — Saab et al. (2026) · *paper, advanced, method*
+
 ## Hansen, Christian
 
 - [Double/debiased machine learning for treatment and structural parameters](../resources/papers/chernozhukov2018double.md) — Chernozhukov et al. (2018) · *paper, advanced, foundational*
+
+## Melnychuk, Valentyn
+
+- [CrispyDrug: A Causal Framework for Learning Shared Representations of Genetic and Chemical Perturbations](../resources/papers/saab2026crispydrug.md) — Saab et al. (2026) · *paper, advanced, method*
 
 ## Newey, Whitney
 
@@ -37,6 +53,18 @@
 ## Robins, James
 
 - [Double/debiased machine learning for treatment and structural parameters](../resources/papers/chernozhukov2018double.md) — Chernozhukov et al. (2018) · *paper, advanced, foundational*
+
+## Saab, Frederic
+
+- [CrispyDrug: A Causal Framework for Learning Shared Representations of Genetic and Chemical Perturbations](../resources/papers/saab2026crispydrug.md) — Saab et al. (2026) · *paper, advanced, method*
+
+## Saur, Dieter
+
+- [CrispyDrug: A Causal Framework for Learning Shared Representations of Genetic and Chemical Perturbations](../resources/papers/saab2026crispydrug.md) — Saab et al. (2026) · *paper, advanced, method*
+
+## Schweisthal, Jonas
+
+- [CrispyDrug: A Causal Framework for Learning Shared Representations of Genetic and Chemical Perturbations](../resources/papers/saab2026crispydrug.md) — Saab et al. (2026) · *paper, advanced, method*
 
 ## Wager, Stefan
 

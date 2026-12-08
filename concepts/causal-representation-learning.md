@@ -19,8 +19,8 @@ Learning high-level causal variables and their relations from low-level observat
 
 **Related:** [Causal discovery](causal-discovery.md)  
 
-## Resources (0)
+## Resources (1)
 
-*No resources yet.*
+- [CrispyDrug: A Causal Framework for Learning Shared Representations of Genetic and Chemical Perturbations](../resources/papers/saab2026crispydrug.md) — Saab et al. (2026) · *paper, advanced, method*
 
 <!-- END GENERATED -->

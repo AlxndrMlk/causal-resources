@@ -24,9 +24,9 @@ Each concept page in `concepts/` has the definition, aliases and the same resour
 
 *No resources yet.*
 
-## [Causal representation learning](../concepts/causal-representation-learning.md) (0)
+## [Causal representation learning](../concepts/causal-representation-learning.md) (1)
 
-*No resources yet.*
+- [CrispyDrug: A Causal Framework for Learning Shared Representations of Genetic and Chemical Perturbations](../resources/papers/saab2026crispydrug.md) — Saab et al. (2026) · *paper, advanced, method*
 
 ## [Collider bias](../concepts/collider-bias.md) (0)
 
@@ -53,9 +53,9 @@ Each concept page in `concepts/` has the definition, aliases and the same resour
 
 *No resources yet.*
 
-## [Difference-in-differences](../concepts/difference-in-differences.md) (0)
+## [Difference-in-differences](../concepts/difference-in-differences.md) (1)
 
-*No resources yet.*
+- [Causal Inference with Differences-in-Differences](../resources/books/dechaisemartin2027causal.md) — de Chaisemartin & D'Haultfoeuille (2027) · *book, intermediate, textbook*
 
 ## [do-operator and do-calculus](../concepts/do-operator.md) (0)
 
@@ -127,9 +127,9 @@ Each concept page in `concepts/` has the definition, aliases and the same resour
 
 *No resources yet.*
 
-## [Parallel trends](../concepts/parallel-trends.md) (0)
+## [Parallel trends](../concepts/parallel-trends.md) (1)
 
-*No resources yet.*
+- [Causal Inference with Differences-in-Differences](../resources/books/dechaisemartin2027causal.md) — de Chaisemartin & D'Haultfoeuille (2027) · *book, intermediate, textbook*
 
 ## [PC and FCI algorithms](../concepts/pc-algorithm.md) (0)
 
@@ -167,9 +167,9 @@ Each concept page in `concepts/` has the definition, aliases and the same resour
 
 *No resources yet.*
 
-## [Synthetic control](../concepts/synthetic-control.md) (0)
+## [Synthetic control](../concepts/synthetic-control.md) (1)
 
-*No resources yet.*
+- [Causal Inference with Differences-in-Differences](../resources/books/dechaisemartin2027causal.md) — de Chaisemartin & D'Haultfoeuille (2027) · *book, intermediate, textbook*
 
 ## [Transportability / data fusion](../concepts/transportability.md) (0)
 
