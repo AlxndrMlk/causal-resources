@@ -34,6 +34,9 @@ ARXIV_RE = re.compile(r"arxiv\.org/(?:abs|pdf|html)/([0-9]{4}\.[0-9]{4,5}|[a-z\-
 ARXIV_BARE = re.compile(r"^(?:arxiv:)?([0-9]{4}\.[0-9]{4,5})(?:v\d+)?$", re.I)
 ISBN_RE = re.compile(r"^(?:isbn:?\s*)?([0-9Xx\- ]{10,17})$")
 GITHUB_RE = re.compile(r"github\.com/([^/\s]+)/([^/\s#?]+)", re.I)
+# Social-media posts (type "post"). Short links (lnkd.in, t.co) are matched on the final URL after redirects.
+POST_HOSTS = {"linkedin.com": "LinkedIn", "x.com": "X", "twitter.com": "X", "bsky.app": "Bluesky",
+              "threads.net": "Threads", "mastodon.social": "Mastodon", "fosstodon.org": "Mastodon"}
 
 STOP = {"a", "an", "the", "on", "of", "in", "for", "to", "and", "with", "from", "towards", "toward", "via", "is", "are"}
 
@@ -166,8 +169,14 @@ def from_github(owner: str, repo: str) -> dict:
     }
 
 
+def _post_platform(url: str) -> str | None:
+    host = re.sub(r"^www\.", "", re.sub(r"^https?://", "", url).split("/")[0].lower())
+    return next((name for h, name in POST_HOSTS.items() if host == h or host.endswith("." + h)), None)
+
+
 def from_webpage(url: str) -> dict:
-    page = _get(url).text
+    resp = _get(url)
+    page = resp.text
     metas: dict[str, list[str]] = {}
     for m in re.finditer(r"<meta\s+[^>]*?(?:name|property)=[\"']([^\"']+)[\"'][^>]*?content=[\"']([^\"']*)[\"']", page, re.I):
         metas.setdefault(m.group(1).lower(), []).append(html.unescape(m.group(2)))
@@ -188,11 +197,38 @@ def from_webpage(url: str) -> dict:
     authors = [a if "," in a else (lambda p: f"{p[1]}, {p[0]}" if len(p) == 2 else a)(a.rsplit(" ", 1)) for a in authors]
     date = first("citation_publication_date") or first("citation_date") or first("article:published_time") or ""
     year = re.search(r"(19|20)\d{2}", date)
+    if platform := _post_platform(resp.url):
+        return from_post(resp.url, page, platform, title, authors, year, first)
     return {
         "type": "blog", "title": title, "authors": authors,
         "year": int(year.group()) if year else None,
         "venue": first("citation_journal_title") or first("og:site_name"),
         "url": url, "abstract": first("description") or first("og:description"),
+    }
+
+
+def from_post(url, page, platform, title, authors, year, first) -> dict:
+    """A social-media post. The page title is usually '<post text...> | <Author>', so the author is split
+    off and the title shortened; the agent should rewrite the title to something descriptive.
+    Images attached to the post (og:image) are listed so the agent can read them: they often carry the content."""
+    if platform == "LinkedIn":
+        url = url.split("?")[0]
+        if not authors and " | " in title:
+            title, name = title.rsplit(" | ", 1)
+            authors = [(lambda p: f"{p[1]}, {p[0]}" if len(p) == 2 else name)(name.strip().rsplit(" ", 1))]
+        if not year and (d := re.search(r'"datePublished"\s*:\s*"((?:19|20)\d{2})', page)):
+            year = d
+    title = re.sub(r"\s*\u2026$|\.\.\.$", "", title).strip()
+    if len(title) > 120:
+        title = title[:117].rsplit(" ", 1)[0] + "..."
+    images = [html.unescape(m) for m in dict.fromkeys(re.findall(
+        r'<meta\s+[^>]*?(?:property|name)=["\'](?:og:image|twitter:image)["\'][^>]*?content=["\']([^"\']+)', page, re.I))]
+    return {
+        "type": "post", "title": title, "authors": authors,
+        "year": int(year.group(1) if year.re.groups else year.group()) if year else None,
+        "venue": platform, "url": url,
+        "abstract": first("description") or first("og:description"),
+        "images": images,
     }
 
 

@@ -7,7 +7,7 @@
   "properties": {
     "id": {"type": "string", "pattern": "^[a-z0-9]+[0-9]{4}[a-z0-9]*$|^[a-z0-9][a-z0-9-]*[a-z0-9]$",
            "description": "File name without .md, also the BibTeX key. Works: <firstauthorlast><year><firsttitleword>, e.g. chernozhukov2018double. Software/courses may use a slug, e.g. doubleml-python."},
-    "type": {"enum": ["paper", "book", "chapter", "thesis", "report", "software", "course", "talk", "tutorial", "blog", "dataset"]},
+    "type": {"enum": ["paper", "book", "chapter", "thesis", "report", "software", "course", "talk", "tutorial", "blog", "post", "dataset"]},
     "title": {"type": "string", "minLength": 1},
     "authors": {"type": "array", "items": {"type": "string", "minLength": 1},
                 "description": "\"Last, First\" strings in original order. Organisations as plain names."},

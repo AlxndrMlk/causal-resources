@@ -69,3 +69,11 @@ def test_skeleton_fails_until_filled(repo):
 def test_id_collision_gets_suffix():
     meta = {"title": "Causality", "authors": ["Pearl, Judea"], "year": 2009}
     assert make_id(meta, {"pearl2009causality"}) == "pearl2009causalitya"
+
+
+def test_post_platform_detection():
+    import add
+    assert add._post_platform("https://www.linkedin.com/posts/x-123") == "LinkedIn"
+    assert add._post_platform("https://x.com/someone/status/1") == "X"
+    assert add._post_platform("https://bsky.app/profile/a/post/b") == "Bluesky"
+    assert add._post_platform("https://example.com/blog/post") is None

@@ -29,6 +29,7 @@ TYPE_DIRS = {
     "talk": "talks",
     "tutorial": "tutorials",
     "blog": "blogs",
+    "post": "posts",
     "dataset": "datasets",
 }
 

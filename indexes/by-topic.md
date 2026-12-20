@@ -8,9 +8,13 @@ Topic tree: `vocab/topics.yaml`.
 
 ### Potential outcomes / Rubin causal model `foundations/potential-outcomes` (0)
 
-### Causal graphs, SCMs and do-calculus `foundations/graphical-models` (0)
+### Causal graphs, SCMs and do-calculus `foundations/graphical-models` (1)
 
-### Philosophy and history of causality `foundations/philosophy` (0)
+- [Traditions that coalesced into graphical causal models (pre-1980 history, a preliminary list)](../resources/posts/weinberger2026traditions.md) — Weinberger (2026) · *post, intro, other*
+
+### Philosophy and history of causality `foundations/philosophy` (1)
+
+- [Traditions that coalesced into graphical causal models (pre-1980 history, a preliminary list)](../resources/posts/weinberger2026traditions.md) — Weinberger (2026) · *post, intro, other*
 
 ### Association, intervention, counterfactuals `foundations/ladder-of-causation` (0)
 

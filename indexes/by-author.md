@@ -82,3 +82,7 @@
 
 - [Estimation and Inference of Heterogeneous Treatment Effects using Random Forests](../resources/papers/wager2018estimation.md) — Wager & Athey (2018) · *paper, advanced, foundational*
 
+## Weinberger, Naftali
+
+- [Traditions that coalesced into graphical causal models (pre-1980 history, a preliminary list)](../resources/posts/weinberger2026traditions.md) — Weinberger (2026) · *post, intro, other*
+

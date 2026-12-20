@@ -12,17 +12,17 @@ Each concept page in `concepts/` has the definition, aliases and the same resour
 
 *No resources yet.*
 
-## [Causal discovery](../concepts/causal-discovery.md) (0)
+## [Causal discovery](../concepts/causal-discovery.md) (1)
 
-*No resources yet.*
+- [Traditions that coalesced into graphical causal models (pre-1980 history, a preliminary list)](../resources/posts/weinberger2026traditions.md) — Weinberger (2026) · *post, intro, other*
 
 ## [Causal forests](../concepts/causal-forest.md) (1)
 
 - [Estimation and Inference of Heterogeneous Treatment Effects using Random Forests](../resources/papers/wager2018estimation.md) — Wager & Athey (2018) · *paper, advanced, foundational*
 
-## [Causal graph / DAG](../concepts/causal-graph.md) (0)
+## [Causal graph / DAG](../concepts/causal-graph.md) (1)
 
-*No resources yet.*
+- [Traditions that coalesced into graphical causal models (pre-1980 history, a preliminary list)](../resources/posts/weinberger2026traditions.md) — Weinberger (2026) · *post, intro, other*
 
 ## [Causal representation learning](../concepts/causal-representation-learning.md) (1)
 
@@ -75,17 +75,17 @@ Each concept page in `concepts/` has the definition, aliases and the same resour
 
 - [Target-Weighted Neyman Allocation: Experimental Design for Heterogeneous Treatment Effects under Population Shift](../resources/papers/dang2026target.md) — Dang et al. (2026) · *paper, advanced, method*
 
-## [Faithfulness](../concepts/faithfulness.md) (0)
+## [Faithfulness](../concepts/faithfulness.md) (1)
 
-*No resources yet.*
+- [Traditions that coalesced into graphical causal models (pre-1980 history, a preliminary list)](../resources/posts/weinberger2026traditions.md) — Weinberger (2026) · *post, intro, other*
 
 ## [Front-door criterion](../concepts/front-door-criterion.md) (0)
 
 *No resources yet.*
 
-## [Granger causality](../concepts/granger-causality.md) (0)
+## [Granger causality](../concepts/granger-causality.md) (1)
 
-*No resources yet.*
+- [Traditions that coalesced into graphical causal models (pre-1980 history, a preliminary list)](../resources/posts/weinberger2026traditions.md) — Weinberger (2026) · *post, intro, other*
 
 ## [Ignorability / unconfoundedness](../concepts/ignorability.md) (1)
 
@@ -144,9 +144,9 @@ Each concept page in `concepts/` has the definition, aliases and the same resour
 
 *No resources yet.*
 
-## [Potential outcomes](../concepts/potential-outcomes.md) (0)
+## [Potential outcomes](../concepts/potential-outcomes.md) (1)
 
-*No resources yet.*
+- [Traditions that coalesced into graphical causal models (pre-1980 history, a preliminary list)](../resources/posts/weinberger2026traditions.md) — Weinberger (2026) · *post, intro, other*
 
 ## [Propensity score](../concepts/propensity-score.md) (0)
 
@@ -164,9 +164,9 @@ Each concept page in `concepts/` has the definition, aliases and the same resour
 
 *No resources yet.*
 
-## [Structural causal model](../concepts/structural-causal-model.md) (0)
+## [Structural causal model](../concepts/structural-causal-model.md) (1)
 
-*No resources yet.*
+- [Traditions that coalesced into graphical causal models (pre-1980 history, a preliminary list)](../resources/posts/weinberger2026traditions.md) — Weinberger (2026) · *post, intro, other*
 
 ## [SUTVA](../concepts/sutva.md) (0)
 

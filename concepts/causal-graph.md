@@ -25,8 +25,8 @@ A directed graph whose edges encode direct causal relations; acyclic graphs (DAG
 **Narrower:** [d-separation](d-separation.md)  
 **Related:** [Backdoor criterion](backdoor-criterion.md), [d-separation](d-separation.md)  
 
-## Resources (0)
+## Resources (1)
 
-*No resources yet.*
+- [Traditions that coalesced into graphical causal models (pre-1980 history, a preliminary list)](../resources/posts/weinberger2026traditions.md) — Weinberger (2026) · *post, intro, other*
 
 <!-- END GENERATED -->

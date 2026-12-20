@@ -24,8 +24,8 @@ Learning causal graph structure from data, typically up to an equivalence class,
 **Narrower:** [Faithfulness](faithfulness.md), [LiNGAM and additive noise models](lingam.md), [NOTEARS and continuous-optimization discovery](notears.md), [PC and FCI algorithms](pc-algorithm.md)  
 **Related:** [Faithfulness](faithfulness.md), [LiNGAM and additive noise models](lingam.md), [NOTEARS and continuous-optimization discovery](notears.md), [PC and FCI algorithms](pc-algorithm.md)  
 
-## Resources (0)
+## Resources (1)
 
-*No resources yet.*
+- [Traditions that coalesced into graphical causal models (pre-1980 history, a preliminary list)](../resources/posts/weinberger2026traditions.md) — Weinberger (2026) · *post, intro, other*
 
 <!-- END GENERATED -->

@@ -23,9 +23,9 @@ Framework that defines causal effects as contrasts between the outcomes a unit w
 **Narrower:** [Average treatment effect](ate.md), [Ignorability / unconfoundedness](ignorability.md), [Positivity / overlap](positivity.md), [SUTVA](sutva.md)  
 **Related:** [Average treatment effect](ate.md), [SUTVA](sutva.md)  
 
-## Resources (0)
+## Resources (1)
 
-*No resources yet.*
+- [Traditions that coalesced into graphical causal models (pre-1980 history, a preliminary list)](../resources/posts/weinberger2026traditions.md) — Weinberger (2026) · *post, intro, other*
 
 ### Via narrower concepts
 

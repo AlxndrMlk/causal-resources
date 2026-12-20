@@ -20,7 +20,8 @@ There are two jobs: **add** a resource from a link, and **answer questions** abo
 | `scripts/` | `add.py`, `validate.py`, `build.py`, `query.py` | — |
 
 Type → directory: paper→`papers`, book→`books`, chapter→`chapters`, thesis→`theses`, report→`reports`,
-software→`software`, course→`courses`, talk→`talks`, tutorial→`tutorials`, blog→`blogs`, dataset→`datasets`.
+software→`software`, course→`courses`, talk→`talks`, tutorial→`tutorials`, blog→`blogs`, post→`posts` (social-media posts: LinkedIn, X, Bluesky, ...),
+dataset→`datasets`.
 
 ## Running the scripts
 
@@ -57,6 +58,11 @@ Elsewhere: `uv sync` then `uv run python scripts/...` (deps: pyyaml, jsonschema,
    - If the link is an arXiv preprint and no `doi` came back, look for a published version: search the title on
      Crossref or the web. If one exists, rerun `add.py` with that DOI, and keep the arxiv id in the entry.
    - If the link is a talk, course, blog or tutorial page, pass `--type` when the guess is wrong.
+   - **Social-media posts** (LinkedIn, X, Bluesky, ...; short links like `lnkd.in` are followed) come back as `type: post`
+     with an `images` list. The content often sits in an attached image (a table, figure or slide): download it and
+     read it, then summarize it and transcribe its key content into `## Notes`. Don't commit the image itself.
+     Replace the auto-generated title (the truncated post text) with a short descriptive one, and rename the
+     file/`id` to match. If the post just links to a paper, add the paper instead.
 2. **Create the skeleton:** `$PY scripts/add.py "<link>" --write [--type ...]`.
 3. **Read the resource.** Use the full text if it's open access (`pdf_url`), otherwise the abstract or landing page.
 4. **Fill in every TODO** in the new file:

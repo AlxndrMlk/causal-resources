@@ -21,8 +21,8 @@ Assumption that all conditional independencies in the data are implied by d-sepa
 **Broader:** [Causal discovery](causal-discovery.md)  
 **Related:** [d-separation](d-separation.md)  
 
-## Resources (0)
+## Resources (1)
 
-*No resources yet.*
+- [Traditions that coalesced into graphical causal models (pre-1980 history, a preliminary list)](../resources/posts/weinberger2026traditions.md) — Weinberger (2026) · *post, intro, other*
 
 <!-- END GENERATED -->

@@ -20,8 +20,8 @@ X Granger-causes Y if X's past improves prediction of Y beyond Y's own past; cau
 
 **Related:** [Causal discovery](causal-discovery.md)  
 
-## Resources (0)
+## Resources (1)
 
-*No resources yet.*
+- [Traditions that coalesced into graphical causal models (pre-1980 history, a preliminary list)](../resources/posts/weinberger2026traditions.md) — Weinberger (2026) · *post, intro, other*
 
 <!-- END GENERATED -->
